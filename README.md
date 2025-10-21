@@ -1,1 +1,1 @@
-Second repository for submodule test
+Second repository for submodule
